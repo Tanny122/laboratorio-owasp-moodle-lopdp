@@ -1,0 +1,49 @@
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking host.docker.internal (be patient)
+
+
+Server Software:        Apache/2.4.65
+Server Hostname:        host.docker.internal
+Server Port:            8081
+
+Document Path:          /
+Document Length:        0 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.110 seconds
+Complete requests:      200
+Failed requests:        0
+Non-2xx responses:      200
+Keep-Alive requests:    200
+Total transferred:      50810 bytes
+HTML transferred:       0 bytes
+Requests per second:    1815.16 [#/sec] (mean)
+Time per request:       5.509 [ms] (mean)
+Time per request:       0.551 [ms] (mean, across all concurrent requests)
+Transfer rate:          450.33 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.6      0       4
+Processing:     2    5   2.9      4      19
+Waiting:        1    5   2.9      4      19
+Total:          2    5   3.3      4      21
+
+Percentage of the requests served within a certain time (ms)
+  50%      4
+  66%      5
+  75%      6
+  80%      6
+  90%      8
+  95%     11
+  98%     21
+  99%     21
+ 100%     21 (longest request)
+
+--- STDERR ---
+Completed 100 requests
+Completed 200 requests
+Finished 200 requests

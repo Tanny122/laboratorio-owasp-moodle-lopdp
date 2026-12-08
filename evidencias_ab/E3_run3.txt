@@ -1,0 +1,52 @@
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking host.docker.internal (be patient)
+
+
+Server Software:        nginx
+Server Hostname:        host.docker.internal
+Server Port:            443
+SSL/TLS Protocol:       TLSv1.3,TLS_AES_256_GCM_SHA384,2048,256
+Server Temp Key:        X25519 253 bits
+TLS Server Name:        portal.universidad.edu.ec
+
+Document Path:          /
+Document Length:        0 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.184 seconds
+Complete requests:      200
+Failed requests:        0
+Non-2xx responses:      200
+Keep-Alive requests:    200
+Total transferred:      125400 bytes
+HTML transferred:       0 bytes
+Requests per second:    1089.15 [#/sec] (mean)
+Time per request:       9.181 [ms] (mean)
+Time per request:       0.918 [ms] (mean, across all concurrent requests)
+Transfer rate:          666.89 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    1   5.0      0      33
+Processing:     3    7   2.9      6      21
+Waiting:        3    7   2.9      6      21
+Total:          3    8   6.4      6      42
+
+Percentage of the requests served within a certain time (ms)
+  50%      6
+  66%      8
+  75%      9
+  80%      9
+  90%     12
+  95%     19
+  98%     34
+  99%     41
+ 100%     42 (longest request)
+
+--- STDERR ---
+Completed 100 requests
+Completed 200 requests
+Finished 200 requests

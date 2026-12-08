@@ -1,0 +1,54 @@
+services:
+  mariadb:
+    image: mariadb:10.11
+    environment:
+      - MARIADB_USER=bn_moodle
+      - MARIADB_PASSWORD=moodle_password
+      - MARIADB_DATABASE=bitnami_moodle
+      - MARIADB_ROOT_PASSWORD=root_password
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    networks:
+      - internal-net
+
+  moodle:
+    build: .
+    ports:
+      - "8081:80"
+    environment:
+      - MOODLE_DBTYPE=mariadb
+      - MOODLE_DBHOST=mariadb
+      - MOODLE_DBNAME=bitnami_moodle
+      - MOODLE_DBUSER=bn_moodle
+      - MOODLE_DBPASS=moodle_password
+    volumes:
+      - moodle_data:/var/www/html
+      - moodledata_data:/var/www/moodledata
+    depends_on:
+      - mariadb
+    networks:
+      - internal-net
+
+  nginx-secure:
+    image: nginx:1.24-alpine
+    container_name: nginx-secure-1
+    restart: always
+    ports:
+      - '8088:80'
+      - '443:443'
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - moodle
+    networks:
+      - internal-net
+
+volumes:
+  mariadb_data:
+  moodle_data:
+  moodledata_data:
+
+networks:
+  internal-net:
+    driver: bridge

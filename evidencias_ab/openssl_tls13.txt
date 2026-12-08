@@ -1,0 +1,98 @@
+CONNECTED(000001F8)
+---
+Certificate chain
+ 0 s:C=AU, ST=Some-State, O=Internet Widgits Pty Ltd
+   i:C=AU, ST=Some-State, O=Internet Widgits Pty Ltd
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Oct 13 19:27:02 2026 GMT; NotAfter: Oct 13 19:27:02 2027 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIDSjCCAjKgAwIBAgIUMedkSzM7Lcz4VzYkvJhUiLUIumwwDQYJKoZIhvcNAQEL
+BQAwRTELMAkGA1UEBhMCQVUxEzARBgNVBAgMClNvbWUtU3RhdGUxITAfBgNVBAoM
+GEludGVybmV0IFdpZGdpdHMgUHR5IEx0ZDAeFw0yNjEwMTMxOTI3MDJaFw0yNzEw
+MTMxOTI3MDJaMEUxCzAJBgNVBAYTAkFVMRMwEQYDVQQIDApTb21lLVN0YXRlMSEw
+HwYDVQQKDBhJbnRlcm5ldCBXaWRnaXRzIFB0eSBMdGQwggEiMA0GCSqGSIb3DQEB
+AQUAA4IBDwAwggEKAoIBAQDLHkow2LENFk9vLNnelaE9thw34dBEWvnHpTcBfZFm
+CC58H8F0Sjf/cjuB2cwrfX4PpCyHXkMkG4Yscij8iTT8anFbCRLEnxO9U6hPDYOt
+Adyygz5UfMzICyffB0UTdL6iljQdOzmIwgk1/6a862+b9drCROcdHtpwNVw9SF7x
+/kQfUoXtS8NSvuLYoctAF6YqmaxrEWawyKyV6JveI1quYPp+4hDApUTJFZbzFk5W
+K7h02XLA5mGE5KprsWHLR4WjoolJnx/ujQP1y+pVWvQDGWAcupNmLCg9Fi4K2kCv
+1RWMbm20gP2MvMb9EVsSuBQMLpu6yCjox2fnPsSTjfQFAgMBAAGjMjAwMB0GA1Ud
+DgQWBBT/XrkDuuCrMtQhsa3ZXMCfK2q0RDAPBgNVHRMBAf8EBTADAQH/MA0GCSqG
+SIb3DQEBCwUAA4IBAQBZiB0tH3+LRBp6a1Wf5aK6l/0Bq3+jPwXuKLVPA2V1VZ6I
+lYMe4Uv9X4Ln+I6xQygPscYS/Bb2bS77CaKjYWTxN9WJd31HHzUs2qYgqRVQ21Um
+nNJMqfNgpMXWYhGc8dXQQnbeGSNthFxgo8wnOdS72y1wm+GPJWGT4di+Gb87KXL8
+v4eTGZPbitkDuN/B7udOH6zuaOS0yz33WgRTrkHT0R2rnsw6GnaeU/Jeouu2U6px
+cFjGWQuzg2Prb68wxqvyHndPX9S7n667muXSZt9qerADzrHQBde1/7Vj6/g7xryR
+yzQvY3N7e9V8I7xj8zabJGKm0tckhybmZNPrqeA7
+-----END CERTIFICATE-----
+subject=C=AU, ST=Some-State, O=Internet Widgits Pty Ltd
+issuer=C=AU, ST=Some-State, O=Internet Widgits Pty Ltd
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 1406 bytes and written 1565 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 2048 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 18 (self-signed certificate)
+---
+ECH: NOT CONFIGURED: -103
+---
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: 9C118E12C3659271412863BD06BAC318784B98F271CBEE86CD36FCB813FEEFE5
+    Session-ID-ctx: 
+    Resumption PSK: 92E5E0D84843BF8C85C6F183506C66501046B379B289353387D5DF76E7C76119D7B0DB476901BE5C056E399F039DEF36
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 86400 (seconds)
+    TLS session ticket:
+    0000 - ba a0 4e eb ff b4 ec ec-65 dd 0e 15 f0 ec 2c 22   ..N.....e.....,"
+    0010 - 2e 0a f5 9c 40 b6 de ae-01 8b 9c 7c 9f c7 25 95   ....@......|..%.
+
+    Start Time: 1796766087
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: EC54D40BDBD2FCEACD30E57D9B829DDD0B4CA66C0F6EE6D6548536169C164F46
+    Session-ID-ctx: 
+    Resumption PSK: C74C11E947BCCDA541906CAE5E1C2054635FEEAB86817A4B9D3FDBEADE3BFB59E7A927262EB51099DFD91FB8C6F6BB97
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 86400 (seconds)
+    TLS session ticket:
+    0000 - ea b1 10 33 3f 60 c0 35-3c fc 31 77 f5 b0 8d d6   ...3?`.5<.1w....
+    0010 - c4 d2 6f a7 d3 e3 1a b8-d0 38 1e b4 b1 ba cc 83   ..o......8......
+
+    Start Time: 1796766087
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK

@@ -1,0 +1,7 @@
+HTTP/1.1 302 Found
+Date: Tue, 08 Dec 2026 21:41:18 GMT
+Server: Apache/2.4.65 (Debian)
+X-Powered-By: PHP/8.1.34
+Location: install.php
+Content-Type: text/html; charset=UTF-8
+

@@ -1,0 +1,8 @@
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Date: Tue, 08 Dec 2026 21:41:19 GMT
+Content-Type: text/html
+Content-Length: 162
+Connection: keep-alive
+Location: https://portal.universidad.edu.ec/
+
